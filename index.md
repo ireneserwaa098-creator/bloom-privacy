@@ -21,4 +21,4 @@ You can delete all app data at any time from **Settings → Clear All Data**, or
 Cycle predictions are estimates for personal tracking only and do not constitute medical advice, diagnosis, or contraception.
 
 ## 6. Contact
-For questions about this policy, contact [Your Support Email].
+For questions about this policy, contact [ireneserwaa098@gmail.com].
