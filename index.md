@@ -2,8 +2,8 @@
 
 *Replace the bracketed details below and host this document on a public web page (such as GitHub Pages or your website) before submitting to Google Play or the App Store.*
 
-**Effective Date:** [Insert Date]  
-**Developer / Contact:** [Your Name or Company] — [Your Support Email]
+**Effective Date:** [20 December2026]  
+**Developer / Contact:** [Ireneserwaa] — [ireneserwaa098@gmail.com]
 
 ## 1. Data Storage
 Bloom Cycle is designed for private, on-device tracking. All cycle dates, flow levels, moods, symptoms, notes, and settings you enter are stored locally on your device. **[Developer Name]** does not operate a server to collect, store, sell, or share your personal health data.
